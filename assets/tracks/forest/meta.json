@@ -1,0 +1,29 @@
+{
+  "id": "forest",
+  "name": "森林发夹",
+  "theme": "森林",
+  "accent": "#68a84d",
+  "difficulty": 3,
+  "music": "tracks/forest/music.ogg",
+  "card": "tracks/forest/card.png",
+  "thumb": "tracks/forest/thumb.png",
+  "minimap": "tracks/forest/minimap.png",
+  "minimapProjection": {
+    "centerX": 571.3153076171875,
+    "centerY": 723.6490478515625,
+    "scale": 0.21105343103408813
+  },
+  "scene": "tracks/forest/track.gltf",
+  "sky": "tracks/forest/sky.gltf",
+  "route": "tracks/forest/route.json",
+  "start": [
+    738.8547,
+    60.3953,
+    -338.8533
+  ],
+  "startYaw": -3.11006,
+  "skyColor": "#86c4dd",
+  "fogColor": "#7c9c62",
+  "halfWidth": 18.5,
+  "length": 4669.43
+}
