@@ -1,0 +1,1 @@
+import{an as e}from"./index-DRVZLof3.js";const t=""+new URL("gf3044-drive-camera-Cqn9WOki.wasm",import.meta.url).href;async function n(){const a=await fetch(t);if(!a.ok)throw new Error(`GF3044 Drive camera fetch failed: ${a.status}`);const{instance:r}=await WebAssembly.instantiate(await a.arrayBuffer());return e(r.exports)}export{n as loadDriveCamera};
